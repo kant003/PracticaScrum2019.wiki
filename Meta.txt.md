@@ -1,0 +1,1 @@
+Desarrollar una primera versión con la mayoría de la funcionalidades pedidas por el cliente.
